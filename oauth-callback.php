@@ -3,7 +3,7 @@ require_once 'vendor/autoload.php';
 
 $client = new Google_Client();
 $client->setAuthConfig('client_secret_calendar.json');
-$client->setRedirectUri('https://landisher.com/calendar/oauth-callback.php');
+$client->setRedirectUri('https://dimsto.com/calendar/oauth-callback.php');
 $client->addScope(Google_Service_Calendar::CALENDAR_READONLY);
 $client->addScope(Google_Service_Tasks::TASKS_READONLY);
 
