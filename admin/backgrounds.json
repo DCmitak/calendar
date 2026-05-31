@@ -1,0 +1,657 @@
+[
+    {
+        "name": "14.jpg",
+        "file": "admin/img/backgrounds/14.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "15.jpg",
+        "file": "admin/img/backgrounds/15.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "16.jpg",
+        "file": "admin/img/backgrounds/16.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "17.jpg",
+        "file": "admin/img/backgrounds/17.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "18.jpg",
+        "file": "admin/img/backgrounds/18.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "19.jpg",
+        "file": "admin/img/backgrounds/19.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "1.jpg",
+        "file": "admin/img/backgrounds/1.jpg",
+        "active": false
+    },
+    {
+        "name": "2.jpg",
+        "file": "admin/img/backgrounds/2.jpg",
+        "active": false
+    },
+    {
+        "name": "3.jpg",
+        "file": "admin/img/backgrounds/3.jpg",
+        "active": false
+    },
+    {
+        "name": "4.jpg",
+        "file": "admin/img/backgrounds/4.jpg",
+        "active": false
+    },
+    {
+        "name": "5.jpg",
+        "file": "admin/img/backgrounds/5.jpg",
+        "active": false
+    },
+    {
+        "name": "6.jpg",
+        "file": "admin/img/backgrounds/6.jpg",
+        "active": false
+    },
+    {
+        "name": "7.jpg",
+        "file": "admin/img/backgrounds/7.jpg",
+        "active": false
+    },
+    {
+        "name": "8.jpg",
+        "file": "admin/img/backgrounds/8.jpg",
+        "active": true
+    },
+    {
+        "name": "9.jpg",
+        "file": "admin/img/backgrounds/9.jpg",
+        "active": true
+    },
+    {
+        "name": "10.jpg",
+        "file": "admin/img/backgrounds/10.jpg",
+        "active": false
+    },
+    {
+        "name": "11.jpg",
+        "file": "admin/img/backgrounds/11.jpg",
+        "active": false
+    },
+    {
+        "name": "new-veli.jpg",
+        "file": "admin/img/backgrounds/new-veli.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "new2.jpg",
+        "file": "admin/img/backgrounds/new2.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "new1.jpg",
+        "file": "admin/img/backgrounds/new1.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "july.jpg",
+        "file": "admin/img/backgrounds/july.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "newyear2.jpg",
+        "file": "admin/img/backgrounds/newyear2.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "banici.jpg",
+        "file": "admin/img/backgrounds/banici.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "koleda1.jpg",
+        "file": "admin/img/backgrounds/koleda1.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "veliii.jpg",
+        "file": "admin/img/backgrounds/veliii.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "new3.jpg",
+        "file": "admin/img/backgrounds/new3.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "new4.jpg",
+        "file": "admin/img/backgrounds/new4.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "new5.jpg",
+        "file": "admin/img/backgrounds/new5.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "new6.jpg",
+        "file": "admin/img/backgrounds/new6.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "new7.jpg",
+        "file": "admin/img/backgrounds/new7.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "new8.jpg",
+        "file": "admin/img/backgrounds/new8.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "new9.jpg",
+        "file": "admin/img/backgrounds/new9.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "new10.jpg",
+        "file": "admin/img/backgrounds/new10.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "new11.jpg",
+        "file": "admin/img/backgrounds/new11.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "new12.jpg",
+        "file": "admin/img/backgrounds/new12.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "new13.jpg",
+        "file": "admin/img/backgrounds/new13.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "new14.jpg",
+        "file": "admin/img/backgrounds/new14.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "new15.jpg",
+        "file": "admin/img/backgrounds/new15.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "new16.jpg",
+        "file": "admin/img/backgrounds/new16.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "new17.jpg",
+        "file": "admin/img/backgrounds/new17.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "new18.jpg",
+        "file": "admin/img/backgrounds/new18.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "new19.jpg",
+        "file": "admin/img/backgrounds/new19.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "new20.jpg",
+        "file": "admin/img/backgrounds/new20.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "new21.jpg",
+        "file": "admin/img/backgrounds/new21.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "newimage1.jpg",
+        "file": "admin/img/backgrounds/newimage1.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "newimage2.jpg",
+        "file": "admin/img/backgrounds/newimage2.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "newimage3.jpg",
+        "file": "admin/img/backgrounds/newimage3.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "newimage4.jpg",
+        "file": "admin/img/backgrounds/newimage4.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "newimage5.jpg",
+        "file": "admin/img/backgrounds/newimage5.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "newimage6.jpg",
+        "file": "admin/img/backgrounds/newimage6.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "newimage7.jpg",
+        "file": "admin/img/backgrounds/newimage7.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "newimage8.jpg",
+        "file": "admin/img/backgrounds/newimage8.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "newimage9.jpg",
+        "file": "admin/img/backgrounds/newimage9.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "newimage231.jpg",
+        "file": "admin/img/backgrounds/newimage231.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "newimage324.jpg",
+        "file": "admin/img/backgrounds/newimage324.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "newimage434.jpg",
+        "file": "admin/img/backgrounds/newimage434.jpg",
+        "active": false,
+        "type": "image"
+    },
+    {
+        "name": "2025-1.jpg",
+        "file": "admin/img/backgrounds/2025-1.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-2.jpg",
+        "file": "admin/img/backgrounds/2025-2.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-3.jpg",
+        "file": "admin/img/backgrounds/2025-3.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-4.jpg",
+        "file": "admin/img/backgrounds/2025-4.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-5.jpg",
+        "file": "admin/img/backgrounds/2025-5.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-6.jpg",
+        "file": "admin/img/backgrounds/2025-6.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-7.jpg",
+        "file": "admin/img/backgrounds/2025-7.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-8.jpg",
+        "file": "admin/img/backgrounds/2025-8.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-9.jpg",
+        "file": "admin/img/backgrounds/2025-9.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-10.jpg",
+        "file": "admin/img/backgrounds/2025-10.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-11.jpg",
+        "file": "admin/img/backgrounds/2025-11.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-12.jpg",
+        "file": "admin/img/backgrounds/2025-12.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-13.jpg",
+        "file": "admin/img/backgrounds/2025-13.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-14.jpg",
+        "file": "admin/img/backgrounds/2025-14.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-15.jpg",
+        "file": "admin/img/backgrounds/2025-15.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-16.jpg",
+        "file": "admin/img/backgrounds/2025-16.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-17.jpg",
+        "file": "admin/img/backgrounds/2025-17.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-18.jpg",
+        "file": "admin/img/backgrounds/2025-18.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-19.jpg",
+        "file": "admin/img/backgrounds/2025-19.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-20.jpg",
+        "file": "admin/img/backgrounds/2025-20.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-21.jpg",
+        "file": "admin/img/backgrounds/2025-21.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-22.jpg",
+        "file": "admin/img/backgrounds/2025-22.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-23.jpg",
+        "file": "admin/img/backgrounds/2025-23.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-24.jpg",
+        "file": "admin/img/backgrounds/2025-24.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-25.jpg",
+        "file": "admin/img/backgrounds/2025-25.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-26.jpg",
+        "file": "admin/img/backgrounds/2025-26.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-27.jpg",
+        "file": "admin/img/backgrounds/2025-27.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-28.jpg",
+        "file": "admin/img/backgrounds/2025-28.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "2025-29.jpg",
+        "file": "admin/img/backgrounds/2025-29.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "202530jpg.jpg",
+        "file": "admin/img/backgrounds/202530jpg.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "202531.jpg",
+        "file": "admin/img/backgrounds/202531.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "202532.jpg",
+        "file": "admin/img/backgrounds/202532.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "202533.jpg",
+        "file": "admin/img/backgrounds/202533.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "202534.jpg",
+        "file": "admin/img/backgrounds/202534.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "202535.jpg",
+        "file": "admin/img/backgrounds/202535.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "202536.jpg",
+        "file": "admin/img/backgrounds/202536.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "202537.jpg",
+        "file": "admin/img/backgrounds/202537.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "202538.jpg",
+        "file": "admin/img/backgrounds/202538.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "202539.jpg",
+        "file": "admin/img/backgrounds/202539.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "202540.jpg",
+        "file": "admin/img/backgrounds/202540.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "202541.jpg",
+        "file": "admin/img/backgrounds/202541.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "202542.jpg",
+        "file": "admin/img/backgrounds/202542.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "202543.jpg",
+        "file": "admin/img/backgrounds/202543.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "202544.jpg",
+        "file": "admin/img/backgrounds/202544.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "202545.jpg",
+        "file": "admin/img/backgrounds/202545.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "202546.jpg",
+        "file": "admin/img/backgrounds/202546.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "202547.jpg",
+        "file": "admin/img/backgrounds/202547.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "202548.jpg",
+        "file": "admin/img/backgrounds/202548.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "202549.jpg",
+        "file": "admin/img/backgrounds/202549.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "202550.jpg",
+        "file": "admin/img/backgrounds/202550.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "202551.jpg",
+        "file": "admin/img/backgrounds/202551.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "202552.jpg",
+        "file": "admin/img/backgrounds/202552.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "202553.jpg",
+        "file": "admin/img/backgrounds/202553.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "202555.jpg",
+        "file": "admin/img/backgrounds/202555.jpg",
+        "active": true,
+        "type": "image"
+    },
+    {
+        "name": "1-solun.jpg",
+        "file": "admin/img/backgrounds/1-solun.jpg",
+        "active": true,
+        "type": "image"
+    }
+]

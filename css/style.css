@@ -1,0 +1,535 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column; /* Stack elements vertically */
+    justify-content: flex-end;
+    align-items: center; /* Center other content horizontally */
+    height: 100vh; /* Full viewport height */
+    width: 100vw; /* Full viewport width */
+    position: relative; /* Enable absolute positioning for child elements */
+    overflow: hidden; /* Prevent scrollbars */
+    
+    /* Background styles */
+    background-size: cover;
+    background-position: center top;
+    transition: background-image 1s ease-in-out;
+}
+
+
+/* Calendar Section */
+#calendar {
+    position: relative;
+    width: 95%;
+    max-width: 1080px;
+    height: 50vh;
+    background-color: transparent;
+    padding: 0 !important;
+    border-radius: 10px;
+    overflow: hidden !important; /* Ensure scrollbars are hidden */
+    margin-bottom: 10px;
+}
+
+/* FullCalendar Scrollable Areas */
+.fc .fc-scroller-liquid-absolute,
+.fc-theme-standard .fc-scrollgrid {
+    overflow: hidden !important; /* Disable scroll */
+    height: 100% !important; /* Ensure height matches container */
+}
+
+/* Hide Scrollbars for Webkit Browsers */
+.fc .fc-scroller-liquid-absolute::-webkit-scrollbar,
+#calendar::-webkit-scrollbar {
+    display: none !important;
+}
+
+/* Hide Scrollbars for Firefox */
+.fc .fc-scroller-liquid-absolute,
+#calendar {
+    scrollbar-width: none; /* Hide scrollbars in Firefox */
+}
+
+
+
+
+
+
+/* Remove All Borders */
+.fc-theme-standard td, .fc-theme-standard th {
+    border: none !important; /* Completely remove the borders */
+}
+
+
+/* Add Proper Row Gaps */
+.fc-daygrid {
+    display: grid !important; /* Use grid layout for the day cells */
+}
+
+.fc-theme-standard .fc-scrollgrid {
+     border: none !important; 
+}
+
+/* Style Day Headers (нд, пн, etc.) */
+.fc-col-header-cell {
+    color: black; /* Black text for readability */
+    font-weight: bold; /* Make the text bold */
+    text-align: center; /* Center the header text */
+    padding: 0 5px; /* Add padding for better spacing */
+}
+
+.fc-scrollgrid-sync-inner {
+    background-color: #e4e4e4 !important; /* White background for day headers */
+    border-radius: 8px; /* Optional: Add rounded corners to the header cells */
+    border: 1px solid grey; /* Grey border around each day */
+}
+
+/* Day Cell Styling */
+.fc-daygrid-day-frame {
+    background-color: #e4e4e4 !important; /* White background for day headers */
+    border: 1px solid grey; /* Grey border around each day */
+    border-radius: 8px; /* Rounded corners for the day cells */
+   
+}
+
+/* Ensure Equal-Sized Day Cells */
+.fc-daygrid-day {
+    height: 120px !important; /* Fixed height for day cells */
+    box-sizing: border-box;
+}
+
+/* Ensure Event Titles Wrap Properly */
+.fc-event-title {
+    white-space: normal; /* Allow the text to wrap */
+    word-wrap: break-word; /* Ensure long words break */
+    overflow-wrap: break-word; /* Ensure long words break */
+    text-align: left; /* Align text to the left for readability */
+}
+
+/* Allow Events to Expand Naturally */
+.fc-daygrid-day-events {
+    height: auto; /* Let events expand naturally */
+    overflow: visible; /* Ensure all event text is visible */
+}
+
+/* Hide "More Events" Link */
+.fc-daygrid-day-bottom {
+    display: none; /* Hide the "more events" link */
+}
+
+
+.fc-event-title, .fc-sticky {
+    color: black;
+}
+
+
+
+
+/* Highlight today's date with a yellow overlay */
+.fc-day-today {
+    position: relative; /* Ensure the overlay is positioned correctly */
+    background-color: white !important; /* Keep the background white */
+    border-radius: 8px; /* Match the rounded corners of other day cells */
+}
+
+/* Add a yellow overlay for today's date */
+.fc-day-today::after {
+    content: ''; /* Required for the overlay */
+    position: absolute; /* Position relative to the day cell */
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(255, 255, 0, 0.3); /* Semi-transparent yellow */
+    border-radius: 8px; /* Match the rounded corners */
+    pointer-events: none; /* Ensure the overlay doesn't interfere with clicks */
+}
+
+
+
+
+
+/* Hide the header buttons */
+
+
+/* Center the title after removing the buttons */
+.fc-header-toolbar {
+    justify-content: center !important; /* Center the title */
+}
+
+.fc-header-toolbar.fc-toolbar.fc-toolbar-ltr {
+    display: flex!important; /* Ensure flexbox layout is used */
+    justify-content: flex-start!important; /* Align items to the left */
+    align-items: left!important; /* Align items vertically in the center */
+}
+
+.fc-header-toolbar .fc-toolbar-chunk {
+    margin-right: 10px; /* Add spacing between chunks (optional) */
+}
+
+/* FONTS */
+
+/* Apply the Fugaz One font and align numbers to the left */
+.fc .fc-daygrid-day-top {
+    display: flex;
+    flex-direction: row; /* Default row direction (no reverse) */
+    justify-content: flex-start; /* Align numbers to the left */
+    align-items: center; /* Vertically center the content */
+    font-family: 'Fugaz One', cursive; /* Use the Fugaz One font */
+    font-size: 1.4rem; /* Adjust font size for better readability */
+    padding-left: 8px; /* Add spacing to the left of the numbers */
+    color: #484748;
+}
+
+
+.fc .fc-toolbar-title {
+    font-family: 'Montserrat', sans-serif; /* Use Mulish for event titles */
+    font-weight: 800;
+    font-size: 2.75em;
+    margin: 0px;
+    text-transform: uppercase;
+    color: white;
+    text-shadow: 2px 2px 3px black;
+    text-align: left;
+}
+
+/* Apply the Muller font to calendar titles and headers */
+.fc-col-header-cell {
+    font-family: 'Mulish', sans-serif; /* Use Mulish for event titles */
+    font-size: 1.4rem; /* Adjust size for readability */
+    font-weight: 700; /* Use bold weight */
+    color: #484748; /* Black text */
+}
+
+/* Allow event and task titles to wrap to multiple lines */
+.fc-event-title, .fc-event {
+    font-family: 'Mulish', sans-serif; /* Use Mulish for event titles */
+    font-weight: 600 !important; /* Use bold weight */
+    font-size: 0.9em !important; /* Set font size */
+    white-space: normal !important; /* Allow text wrapping */
+    word-wrap: break-word; /* Break long words */
+    overflow-wrap: break-word; /* Ensure wrapping in modern browsers */
+    text-align: left; /* Align text to the left (optional) */
+    line-height: 1.2; /* Adjust line height for readability */
+}
+
+
+
+.fc-direction-ltr .fc-button-group > .fc-button:not(:first-child) {
+    border-bottom-left-radius: 0px;
+    border-top-left-radius: 0px;
+    margin-left: 2px;
+}
+
+
+
+.fc-h-event .fc-event-main {
+    color: #000;
+}
+
+
+
+
+
+
+/* WEATHER */
+
+.weather-slider-container {
+    position: absolute !important; /* Allow precise positioning */
+    top: 700px !important; /* Move it 20px from the top of the viewport */
+    right: 40px !important; /* Align 20px from the right edge */
+    width: 395px; /* Set the desired width */
+    height: 310px; /* Set the desired height */
+    margin: 0 !important; /* Remove Swiper's default centering */
+    border-radius: 10px; /* Optional: Rounded corners */
+    overflow: hidden; /* Prevent content overflow */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Optional shadow */
+    z-index: 10; /* Ensure it appears above other elements */
+    background: rgba(21, 30, 38, 0.9); /* Optional: Add a semi-transparent background */
+}
+
+
+
+/* Swiper Slides */
+.swiper-slide {
+    display: flex;
+    justify-content: center; /* Center content within the slide */
+    align-items: center; /* Vertically center content */
+    color: white;
+    padding: 15px;
+    border-radius: 15px;
+    font-family: 'Mulish', sans-serif;
+    box-sizing: border-box; /* Include padding in width/height calculation */
+    height: calc(100% - 40px); /* Account for the height of the pagination */
+}
+
+/* Pagination Dots Always at Bottom */
+.swiper-pagination {
+    position: absolute; /* Position dots relative to the container */
+    bottom: 10px; /* Place dots 10px from the bottom */
+    left: 0;
+    width: 100%; /* Ensure the dots span the full width */
+    text-align: center; /* Center the dots horizontally */
+    z-index: 10; /* Ensure the dots appear above slides */
+}
+
+
+
+.swiper-pagination-bullet {
+    background: #fff!important;
+    opacity: 0.2!important;
+}
+
+.swiper-pagination-bullet-active {
+    opacity: 0.9!important;
+    background: #fff!important;
+}
+
+/* Ensure Slides Fit Perfectly */
+.swiper-wrapper {
+    display: flex;
+    transition: transform 0.3s ease-in-out; /* Smooth slide transition */
+}
+
+.swiper-slide-active {
+    transform: translateX(0); /* Ensure active slide is perfectly aligned */
+}
+
+
+
+
+
+
+
+.weather-left {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    line-height: 1;
+}
+
+.current-weather {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Add space between icon and temperature */
+}
+
+#current-icon, .weather-icon img{
+    width:  80px; /* Adjust size for main weather icon */
+    height: 80px;
+    filter: brightness(0) invert(1); /* Make icons white */
+}
+
+.weather-left h1 {
+    margin: 0;
+    font-size: 3.7rem; /* Adjust size for temperature */
+    font-weight: bold;
+}
+
+.weather-left p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #fff;
+}
+
+.weather-right {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    line-height: 1;
+}
+
+.weather-right h2 {
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+    color: #fff;
+    font-weight: bold;
+}
+
+
+
+ul#forecast-list {
+    padding: 0; /* Remove any extra padding */
+    margin: 0; /* Remove any extra margin */
+}
+
+
+
+.forecast-item {
+    display: flex;
+    justify-content: space-between; /* Distribute space evenly */
+    align-items: center; /* Align items vertically */
+    font-size: 1em;
+    color: #fff;
+    gap: 5px; /* Add consistent spacing between elements */
+    padding: 0; /* Remove any extra padding */
+    margin: 0; /* Remove any extra margin */
+}
+
+.forecast-item img {
+    filter: brightness(0) invert(1); /* Make icons white */
+    width: 40px; /* Set a consistent size for icons */
+    height: 40px; /* Set a consistent size for icons */
+    margin: 0; /* Remove any default margin */
+}
+
+.forecast-item span {
+    display: inline-block;
+    margin: 0 5px;
+    color: #fff;
+    margin: 0; /* Remove any default margin */
+    padding: 0; /* Remove any default padding */
+    line-height: 1.2; /* Adjust line height for compact display */
+}
+
+
+
+
+
+.weather-details, #air-quality {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 15px; /* Add spacing between the items */
+    font-size: 0.9rem; /* Adjust font size */
+    color: #fff; /* Text color for details */
+}
+
+.weather-details span {
+    white-space: nowrap; /* Prevent text from wrapping */
+    margin: 0;
+}
+
+
+
+
+
+
+
+
+/* CLOCK */
+
+
+
+
+#digital-clock {
+    position: fixed; /* Position relative to the viewport */
+    top: 40px; /* Distance from the top of the screen */
+    right: 40px; /* Distance from the right of the screen */
+    font-size: 2em; /* Adjust font size */
+    font-family: 'Montserrat', sans-serif; /* Match the font to your design */
+    font-weight: 800;
+    color: white; /* Set text color */
+    text-shadow: 2px 2px 3px black; /* Optional: Add shadow for better visibility */
+    background: rgba(21, 30, 38, 0.9);
+    padding: 10px 20px; /* Add padding for better spacing */
+    border-radius: 10px; /* Rounded corners */
+    z-index: 1000; /* Ensure it appears above other elements */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.6);
+    animation: clock-glow 3s ease-in-out infinite;
+}
+
+
+
+@keyframes clock-glow {
+    0%, 100% {
+        box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.6);
+    }
+    50% {
+        box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.8);
+    }
+}
+
+
+
+
+
+
+
+/* QUOTES */
+
+
+/* Quote Container Styling */
+.quote-container {
+    position: fixed;
+    bottom: 980px !important; /* Move it 20px from the top of the viewport */
+    left: 40px !important; /* Align 20px from the right edge */
+    max-width: 480px; /* Adjust as needed */
+    padding: 10px 20px;
+    /*background: rgba(21, 30, 38, 0.9);*/
+    color: white;
+    border-radius: 15px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9); /* Subtle shadow effect */
+    z-index: 1000; /* Ensure it appears above other elements */
+}
+
+#quote-text {
+    font-size: 1.1em;
+    margin: 0;
+    font-style: italic;
+    font-family: 'Montserrat', sans-serif; /* Match the font to your design */
+    font-weight: 700!important;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+#quote-author {
+    margin-top: 10px;
+    font-size: 0.8em;
+    font-weight: bold;
+    text-align: left;
+}
+
+
+#daily-quote {
+    animation: fade-in 1.5s ease-in-out;
+}
+
+@keyframes fade-in {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+
+
+
+
+/* MOON */
+.moon-phase img {
+    width: 160px; /* Adjust to desired size */
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.moon-phase h2 {
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+    color: #fff;
+    font-weight: bold;
+}
+
+
+
+
+
+/* SNOW */
+#snow-canvas{
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  pointer-events: none !important;
+  z-index: 2147483647 !important;
+  opacity: 1 !important;
+  display: block !important;
+}
+
+

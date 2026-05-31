@@ -1,0 +1,14 @@
+# Large media folders (skip from git)
+admin/img/
+vendor/
+src/
+
+# Sensitive local credentials/tokens
+client_secret_calendar.json
+tokens/
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+error_log
+admin/error_log
